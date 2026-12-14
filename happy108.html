@@ -1530,5 +1530,18 @@
   render(nameFromHash(), 'forward');
 })();
 </script>
+<style>
+  /* 금천선원 홈페이지로 돌아가는 버튼: 왼쪽 위, 어느 화면에서든 보입니다 (백팔 참회문과 같은 모양) */
+  .temple-top {
+    position: fixed; z-index: 2147483000;
+    top: calc(env(safe-area-inset-top, 0px) + 12px); left: calc(env(safe-area-inset-left, 0px) + 12px);
+    display: inline-flex; align-items: center; gap: .32em; min-height: 44px; padding: 0 1em 0 .8em;
+    font: 700 16px/1 system-ui, -apple-system, "Malgun Gothic", sans-serif; color: #5e4632;
+    background: rgba(255, 251, 243, .92); border: 1.5px solid #8C6A4B; border-radius: 999px;
+    box-shadow: 0 2px 8px rgba(76, 49, 29, .12); text-decoration: none; white-space: nowrap;
+  }
+  .temple-top:active { transform: scale(.95); }
+</style>
+<a class="temple-top" href="https://hwangjeson.github.io/kumcheon/"><span aria-hidden="true">◂</span> 금천선원 홈페이지</a>
 </body>
 </html>
